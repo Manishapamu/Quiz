@@ -1,0 +1,60 @@
+<div *ngIf="!quizCompleted">
+
+  <h2>
+    {{ questions[currentQuestion].question }}
+  </h2>
+
+  <div *ngFor="let option of questions[currentQuestion].options">
+
+    <label>
+
+      <input
+        type="radio"
+        name="answer"
+        [value]="option"
+        (change)="selectedAnswer = option">
+
+      {{ option }}
+
+    </label>
+
+    <br><br>
+
+  </div>
+
+  <button
+    (click)="nextQuestion()"
+    [disabled]="!selectedAnswer">
+
+    Next
+
+  </button>
+<h3>
+    Question {{ currentQuestion + 1 }}
+    of {{ questions.length }}
+  </h3>
+
+</div>
+
+<div *ngIf="quizCompleted">
+
+  <h1>Quiz Completed 🎉</h1>
+
+  <h2>
+    Score: {{ score }}/{{ questions.length }}
+  </h2>
+
+  <h2>
+    {{ resultMessage }}
+  </h2>
+
+  <h3>
+    Percentage:
+    {{ (score / questions.length) * 100 }}%
+  </h3>
+
+  <button (click)="restartQuiz()">
+    Restart Quiz
+  </button>
+
+</div>

@@ -1,0 +1,21 @@
+.container {
+  width: 500px;
+  margin: auto;
+  padding: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+h2 {
+  text-align: left;
+}
+h3{
+    text-align: left;
+}
+button:hover {
+    background-color: rgba(72, 0, 139, 0.64);
+}
