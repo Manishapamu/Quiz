@@ -264,9 +264,13 @@ questions = [
   score = 0;
   quizCompleted = false;
   resultMessage = '';
-
+  userName = '';
+  rollNumber = '';
+  ngOnInit() {
+  this.userName = localStorage.getItem('userName') || '';
+  this.rollNumber = localStorage.getItem('rollNumber') || '';
+}
   nextQuestion() {
-
     if (
       this.selectedAnswer ===
       this.questions[this.currentQuestion].answer

@@ -1,0 +1,26 @@
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+}
+
+.login-box {
+  display: block;
+  text-align: center;
+}
+
+.login-box input,
+.login-box button,
+.login-box label,
+.login-box h2 {
+  display: block;
+  margin: 2px auto;
+}
+label {
+  margin-bottom: 0;
+}
+
+input {
+  margin-top: 0;
+}
